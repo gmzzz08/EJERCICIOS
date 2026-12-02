@@ -1,0 +1,115 @@
+/* 
+Daniel Alonso Gómez
+Noviembre 2026
+Formularios
+*/
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body{
+    background-color: rgb(207, 207, 207);
+    font-family: Arial, Helvetica, sans-serif;
+    width: 80%;
+    margin: auto;
+}
+
+header > h1{
+    font-size: 3rem;
+    text-align: center;
+    color: white;
+    background-color: rgb(40, 1, 49);
+    margin: 30px 120px 20px 120px;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+main{
+    margin: 0px 120px 0px 120px;
+}
+
+fieldset{
+    margin: 20px 0px 20px 0px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: white;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 2rem;
+}
+
+legend{
+    background-color: rgb(0, 110, 255);
+    padding: 10px;
+    color: white;
+    margin: 5px;
+    border-radius: 10px;
+    font-size: 1.4rem;
+}
+
+input{
+    margin: 10px 20px 10px 20px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid grey;
+    justify-content: space-between;
+}
+
+input:hover{
+    background-color: rgb(226, 202, 202);
+}
+
+label{
+    text-align: justify;
+    margin: 10px 20px 0px 20px;
+    font-size: 1.4rem; 
+}
+
+p{
+    display: flex;
+    flex-direction: column;
+}
+
+select{
+    text-align: center;
+    margin: 10px 20px 10px 20px;
+    padding: 10px;
+}
+
+select:hover{
+    background-color: rgb(221, 221, 221);
+}
+
+.final{
+    margin: 20px 0px 20px 0px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: white;
+    align-items: center;
+    h2{
+        text-align: center;
+        padding: 20px;
+        border-radius: 20px;
+        color: white;
+        margin: 20px;
+        background-color: rgb(0, 110, 255);
+    }
+
+    h3{
+        margin: 5px;
+        padding: 5px;
+    }
+}
+
+footer{
+    padding: 50px;
+    text-align: center;
+}
+

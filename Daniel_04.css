@@ -1,0 +1,81 @@
+/*
+Daniel Alonso Gómez
+Septiembre 2026
+Menús
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #f2d27a;
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45));
+}
+
+header {
+    padding: 35px 20px;
+    text-align: center;
+    background: rgba(10, 10, 10, 0.85);
+    border-bottom: 1px solid #b8892d;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 500;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h3 {
+    font-weight: 500;
+    letter-spacing: 4px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav {
+    width: 80%;
+    margin: 30px auto;
+    padding: 15px;
+    text-align: center;
+    background: rgba(10, 10, 10, 0.9);
+    border: 1px solid #b8892d;
+    border-radius: 4px;
+}
+
+a {
+    margin: 0 20px;
+    color: #f2d27a;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+}
+
+img{
+    width: 70%;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 50px 40px;
+    text-align: center;
+    background: rgba(10, 10, 10, 0.82);
+    border: 1px solid #b8892d;
+    border-radius: 4px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: rgba(10, 10, 10, 0.9);
+    border-top: 1px solid #8f6d28;
+    color: #aaa;
+    font-size: 13px;
+}

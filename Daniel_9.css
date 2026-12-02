@@ -1,0 +1,59 @@
+/*
+Daniel Alonso Gómez
+Octubre 2026
+Galería
+*/
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+header,footer{
+    background-color: goldenrod;
+    padding: 20px;
+    text-align: center;
+}
+
+footer{
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+}
+
+main{
+    width: 80%;
+    margin: 25px auto 100px auto;
+    h2{
+    text-align: center;
+    margin-top: 20px;
+}
+}
+
+.info{
+    display: flex;
+}
+
+.sobre{
+    p{
+        border: 3px solid darkgoldenrod;
+        padding: 10px;
+        border-radius: 10px;
+        background-color: rgb(228, 204, 111);
+    }
+}
+
+.Galeria{
+    display: grid;
+    grid-template-columns: 20% 30% 50%;
+    gap: 10px;
+    img{
+        width: 80%;
+        transition: all ease 1s;
+    }
+    img:hover{
+        transform: scale(1.1) rotate(4deg) translate(5px, 0px);
+    }
+}
+

@@ -1,0 +1,51 @@
+/*
+Bloques Div
+Daniel Alonso Gómez
+Octubre 2026
+*/
+
+*{
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    color: white;
+}
+
+h1{
+    color: black;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+}
+
+div{
+    width: 200px;
+    height: 100px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 40px;
+}
+
+#Negra{
+    background-color: black;
+    clear: both;
+    width: 100%;
+}
+
+#Azul{
+    background-color: blue;
+    float: right;
+}
+
+#Verde{
+    background-color: green;
+    float: left;
+}
+
+#Rojo{
+    background-color: red;
+    width: 100%;
+    clear: both;
+}

@@ -1,0 +1,23 @@
+/*
+Hoja de estilo P1
+Daniel Alonso Gómez
+22/09/26
+*/
+
+h1,p,button{
+    padding: 25px;
+    border: 5px solid blue;
+    border-radius: 20px;
+}
+
+h1{
+    background-color: burlywood;
+}
+
+p{
+    background-color: cadetblue;
+}
+
+button{
+    background-color: aquamarine;
+}

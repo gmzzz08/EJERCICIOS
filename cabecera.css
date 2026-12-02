@@ -1,0 +1,61 @@
+/* 
+Daniel Alonso Gómez
+Noviembre 2026
+Cabecera
+*/
+
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+    height: 1600px;
+}
+
+h1{
+    font-size: 4rem;
+}
+
+.nombre-sitio{
+    margin: 5rem auto 5rem auto;
+    text-align: center;
+    span{
+        color: rgb(0, 160, 223);
+        text-shadow: -2px -2px 3px black;
+    }
+}
+
+nav{
+    padding: 2rem 5rem 2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid black;
+    a{
+        text-decoration: none;
+        color: black;
+        padding: 2rem;
+    }
+    a:hover{
+        background-color: rgb(0, 160, 223);
+    }
+}
+
+.img-cabecera{
+    background-image: url(img/habitación.jpg);
+    height: 40rem;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+@media (max-width:25rem){
+    nav{
+        flex-direction: column;
+    }
+}

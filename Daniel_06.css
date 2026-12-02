@@ -1,0 +1,56 @@
+/*
+Daniel Alonso Gómez
+Octubre 2026
+Menús*/
+
+*{
+    margin: 0px;
+    box-sizing: border-box;
+    padding: 0px;
+}
+
+img{
+    float: left;
+    width: 72%;
+    border: 5px double;
+}
+
+.MenuH a{
+    background-color: black;
+    color:white;
+    text-decoration: none;
+    float: left;
+    width: 25%;
+    text-align: center;
+    padding: 20px;
+}
+
+.MenuH a:hover{
+    background-color: white;
+    color: black;
+}
+
+.MenuH{
+    overflow: hidden;
+    border: 5px double;
+}
+
+.menuV{
+    float: left;
+    width: 26%;
+    overflow: hidden;
+    border: 5px double;
+}
+
+.menuV a{
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    display: block;
+}
+
+.menuV a:hover{
+ background-color: white;
+ color: black;
+}

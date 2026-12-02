@@ -1,0 +1,49 @@
+/*
+   Daniel Alonso Gómez
+   Noviembre 2026
+   Tablas
+*/
+
+h1{
+    text-align: center;
+    text-shadow: 1px 1px  1px black;
+    color: brown;
+}
+
+table{
+    margin-top: 50px;
+    caption-side: bottom;
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+    background-image: linear-gradient(to left, rgb(84, 84, 207), white) ;
+    box-shadow: 5px 5px 5px gray;
+    align-items: center;
+}
+
+th{
+    background-color: rgb(103, 186, 201);
+    color: rgb(0, 0, 0);
+}
+
+caption{
+    padding-top: 20px;
+    font-style: italic;
+    color: brown;
+}
+
+td,th{
+    border: 2px solid black;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+img{
+    width: 100%;
+}
+
+body{
+    background-color: aquamarine;
+}

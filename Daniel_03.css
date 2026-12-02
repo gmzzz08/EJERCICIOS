@@ -1,0 +1,20 @@
+p{
+    background-color: rgb(223, 54, 54);
+    border: solid;
+    border-radius: 10px ;
+    border-width: 1px;
+    padding: 5px;
+    text-align: justify;
+}
+body{
+    margin: 50px 25px 50px 25px;
+    background-color: rgb(124, 39, 39);
+}
+
+h1, h2, h3{
+    border: solid;
+    border-radius: 10px;
+    text-align: center;
+    background-color: rgb(255, 0, 0);
+}
+

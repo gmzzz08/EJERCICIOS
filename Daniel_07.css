@@ -1,0 +1,196 @@
+/*
+Daniel Alonso Gómez
+Octubre 2026
+Listas
+*/
+
+*{
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(58, 57, 57);
+    align-items: center;
+}
+
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: solid;
+    border-radius: 20px;
+    text-align: center;
+    background-color: goldenrod;
+    margin: 65px;
+}
+
+header{
+    height: 125px;
+}
+
+
+.LISTAS{
+    border: solid;
+    background-color: rgb(20, 20, 20);
+    color: white;
+    margin: 25px;
+}
+
+#BARSA{
+list-style-type: none;
+   background-image: url(./img/barsa.webp);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#MADRID{
+    list-style-type: none;
+   background-image: url(./img/realmadrid.png);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#PARIS{
+    list-style-type: none;
+   background-image: url(./img/PSG.png);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#MARSELLA{
+    list-style-type: none;
+   background-image: url(./img/marsella.webp);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#MUNICH{
+    list-style-type: none;
+   background-image: url(./img/BAYERN.webp);
+   background-size: 20px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#Dortmund{
+    list-style-type: none;
+   background-image: url(./img/Borussia_Dortmund.png);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#AMERICA{
+    list-style-type: none;
+   background-image: url(./img/AMERICA.png);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#MONTERREY{
+    list-style-type: none;
+   background-image: url(./img/monterrey.webp);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#BOCA{
+    list-style-type: none;
+   background-image: url(./img/BOCA\ JUNIORS.png);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#PLATE{
+    list-style-type: none;
+   background-image: url(./img/RIVER.png);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#LIVERPOOL{
+    list-style-type: none;
+   background-image: url(./img/LIVERPOOL.png);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#MANCHESTER{
+    list-style-type: none;
+   background-image: url(img/MUD.svg);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#AJAX{
+    list-style-type: none;
+   background-image: url(./img/AJAX.webp);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#PSV{
+    list-style-type: none;
+   background-image: url(./img/PSV.png);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#MILAN{
+    list-style-type: none;
+   background-image: url(./img/INTER.webp);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
+
+#TURIN{
+    list-style-type: none;
+   background-image: url(./img/JUVE.svg);
+   background-size: 25px;
+   background-repeat: no-repeat;
+   background-position: left center;
+	   background-position-x: -5px;
+   padding: 0px 0px 0px 25px;
+}
