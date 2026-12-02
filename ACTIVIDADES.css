@@ -1,0 +1,121 @@
+/* 
+Daniel Alonso Gómez
+Diciembre 2026
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    background: #111111;
+    color: #ffffff;
+    padding: 40px 20px;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    margin-bottom: 45px;
+    background: #1c1c1c;
+    border-bottom: 4px solid #e60000;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+    font-size: clamp(25px, 4vw, 42px);
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+header h2 {
+    color: #e60000;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+nav a {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90px;
+    padding: 20px;
+
+    background: #f5f5f5;
+    color: #111111;
+
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+
+    border-radius: 10px;
+    border-left: 6px solid #e60000;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: #e60000;
+    color: #ffffff;
+    transform: translateY(-7px);
+    border-left: 6px solid #ffffff;
+
+    box-shadow: 0 10px 25px rgba(230, 0, 0, 0.4);
+}
+
+nav a:active {
+    transform: scale(0.96);
+}
+
+nav a:focus-visible {
+    outline: 3px solid #e60000;
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    header {
+        padding: 35px 15px;
+    }
+
+    header h2 {
+        font-size: 15px;
+    }
+
+    nav {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    nav a {
+        min-height: 70px;
+    }
+}
+
